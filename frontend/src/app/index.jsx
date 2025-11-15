@@ -1,4 +1,4 @@
-/*
+
 import React from "react";
 import Home from "./home";
 import Header from "@/components/layouts/header.layout";
@@ -15,15 +15,4 @@ const App = () => {
 };
 
 export default App;
-*/
-import IntroForm from "@/config/introToForms/IntroForm";
-import React from "react";
-const App = () => {
-  return (
-    <>
-    <IntroForm/>
-    </>
-  );
-};
 
-export default App;
